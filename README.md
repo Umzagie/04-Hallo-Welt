@@ -1,2 +1,3 @@
 # 04-Hallo Welt
-Erster Code in Python
+Ersten Code in Python erstellt.
+Ein simples "Hallo Welt".
